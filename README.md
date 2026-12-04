@@ -9,6 +9,7 @@ Enterprise Software • Geospatial Technologies • AI-assisted Development • 
 </p>
 
 <p align="center">
+<a href="https://afesohromeo.github.io/">Portfolio</a> •
 <a href="https://www.linkedin.com/in/romeo-afesoh/">LinkedIn</a> •
 <a href="mailto:afesohromeo@gmail.com">Email</a> •
 <a href="https://github.com/afesohromeo">GitHub</a> •
@@ -53,7 +54,7 @@ Agent skills for Flutter apps built with flutter_bloc (Claude Code, Codex, Curso
 
 ### 🧱 [flutter_bloc_kit](https://github.com/afesohromeo/flutter_bloc_kit)
 
-Production-ready Flutter starter kit: a layered architecture inspired by Clean Architecture, with UI and BLoCs organised by feature; BLoC + Freezed, GoRouter, Dio or Serverpod, English and French, responsive layouts and reusable components. Ships with **written engineering standards (51 rules)**, a reference feature, **136 tests**, a screenshot harness and an agent setup (`CLAUDE.md`).
+Production-ready Flutter starter kit: a layered architecture inspired by Clean Architecture, with UI and BLoCs organised by feature; BLoC + Freezed, GoRouter, Dio or Serverpod, English and French, responsive layouts and reusable components. Ships with **written engineering standards (51 rules)**, a reference feature, **134 tests**, a screenshot harness and an agent setup (`CLAUDE.md`).
 
 ---
 
@@ -165,7 +166,6 @@ Agent skills • MCP servers (Dart, Stitch, Serverpod) • Specs and plans befor
 - 📍 Releasing **PlusLocate** on Google Play
 - 🤖 Bringing AI into apps with **Flutter GenUI**
 - 🧰 Growing **flutter-bloc-skills** and **flutter_bloc_kit** from real projects
-- 🌐 Building my portfolio website
 
 ---
 
@@ -173,6 +173,7 @@ Agent skills • MCP servers (Dart, Stitch, Serverpod) • Specs and plans befor
 
 <p align="center">
 
+<a href="https://afesohromeo.github.io/">Portfolio</a> •
 <a href="https://www.linkedin.com/in/romeo-afesoh/">LinkedIn</a> •
 <a href="mailto:afesohromeo@gmail.com">Email</a> •
 <a href="https://github.com/afesohromeo">GitHub</a>
